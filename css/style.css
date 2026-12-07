@@ -98,3 +98,33 @@ a {
       max-width: 1280px;
   }
 }
+
+#tad_web_footer a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+#tad_web_footer a:hover,
+#tad_web_footer a:focus-visible {
+  color: #60FF88;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #005ca8;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

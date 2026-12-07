@@ -1,4 +1,6 @@
 <?php
+defined('XOOPS_ROOT_PATH') || exit('Restricted access');
+
 include_once XOOPS_ROOT_PATH . '/modules/tadtools/language/' . $GLOBALS['xoopsConfig']['language'] . '/theme_common.php';
 
 /**自訂設定之語系**/
@@ -9,7 +11,7 @@ define("TF_FONT_FAMILY_DEFAULT", "\"Helvetica Neue\",Helvetica,Arial,sans-serif"
 define("TF_FONT_FAMILY_DESC", "CSS font-family setup.ex:" . TF_FONT_FAMILY_DEFAULT);
 define("TF_FOOTER_BGCOLOR", "Footer background color");
 define("TF_FOOTER_BGCOLOR_DESC", "Set footer background color.");
-define("TF_FOOTER_IMG", "Footer backgorund image");
+define("TF_FOOTER_IMG", "Footer background image");
 define("TF_FOOTER_IMG_DESC", "Please upload a background image.");
 define("TF_FOOTER_STYLE", "Custom styles");
 define("TF_FOOTER_STYLE_DESC", "You can design footer style by CSS.");

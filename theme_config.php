@@ -1,4 +1,6 @@
 <?php
+defined('XOOPS_ROOT_PATH') || exit('Restricted access');
+
 $tad_web_config['bg_color'] = "#ffffff";
 $tad_web_config['container_bg_color'] = "#ffffff";
 $tad_web_config['side_bg_color'] = "#ffffff";
@@ -15,7 +17,7 @@ $tad_web_config['side_border_color'] = "#ffffff";
 $tad_web_config['navbar_bg_top'] = "#e8fff9";
 $tad_web_config['navbar_bg_bottom'] = "#e8fff9";
 $tad_web_config['navbar_color'] = "#003f48";
-$tad_web_config['navbar_hover'] = "#709800";
+$tad_web_config['navbar_hover'] = "#527000";
 $tad_web_config['navbar_color_hover'] = "#ffffff";
 $tad_web_config['head_left'] = "0";
 $tad_web_config['head_top'] = "-371";

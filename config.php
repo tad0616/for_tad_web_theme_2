@@ -1,4 +1,6 @@
 <?php
+defined('XOOPS_ROOT_PATH') || exit('Restricted access');
+
 //佈景種類是否可自訂
 $theme_change = 0;
 
@@ -207,7 +209,7 @@ $config_enable['navbar_bg_top'] = array('enable' => '1', 'min' => '', 'max' => '
 $config_enable['navbar_bg_bottom'] = array('enable' => '1', 'min' => '', 'max' => '', 'require' => '0', 'default' => '#e8fff9');
 
 //導覽工具列 連結區塊底色[theme_css_navbar.html]
-$config_enable['navbar_hover'] = array('enable' => '1', 'min' => '', 'max' => '', 'require' => '0', 'default' => '#709800');
+$config_enable['navbar_hover'] = array('enable' => '1', 'min' => '', 'max' => '', 'require' => '0', 'default' => '#527000');
 
 //上傳導覽列背景圖[navbar.html]，值：可指定置於「themes/佈景/images/nav_bg/」下的某一檔案名稱
 $config_enable['navbar_img'] = array('enable' => '1', 'min' => '', 'max' => '', 'require' => '0', 'default' => '');
