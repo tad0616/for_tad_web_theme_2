@@ -10,7 +10,7 @@
 
         <{include file="$xoops_rootpath/modules/tadtools/themes_common/meta.tpl"}>
         <!-- 網站的標題及標語 -->
-        <title><{$xoops_sitename|default:''|escape}> - <{$xoops_pagetitle|default:''|escape}></title>
+        <title><{$xoops_sitename|default:''|escape:'html':'UTF-8':false}> - <{$xoops_pagetitle|default:''|escape:'html':'UTF-8':false}></title>
 
         <{$module_css|default:''}>
         <{include file="$xoops_rootpath/modules/tadtools/themes5_tpl/link_css.tpl"}>
